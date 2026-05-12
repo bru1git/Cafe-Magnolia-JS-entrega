@@ -1,0 +1,46 @@
+
+body{
+background:#f5f1eb;
+font-family:Arial, sans-serif;
+}
+
+.hero{
+height:50vh;
+background:linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop');
+background-size:cover;
+background-position:center;
+}
+
+.card{
+border:none;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 4px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+height:220px;
+object-fit:cover;
+}
+
+.card-body{
+padding:20px;
+}
+
+.cart-box{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.cart-item{
+padding:10px 0;
+border-bottom:1px solid #ddd;
+}
